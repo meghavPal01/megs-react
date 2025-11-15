@@ -1,0 +1,29 @@
+{
+  "name": "react",
+  "version": "1.0.0",
+  "description": "This is the react js codes created by THE Meghav Pal",
+  "targets": {
+    "main": false
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meghavPal01/megs-react.git"
+  },
+  "keywords": [],
+  "author": "Meghav Pal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/meghavPal01/megs-react/issues"
+  },
+  "homepage": "https://github.com/meghavPal01/megs-react#readme",
+  "devDependencies": {
+    "parcel": "^2.16.1"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
